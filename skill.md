@@ -7,5 +7,5 @@ Claim bands: 2,500 / 12,500 / 60,000 / 250,000 $GRAPH.
 Model: $GRAPH launches through Orynth, holders receive free WL allocation, public mint follows.
 Price, threshold, cap, dates: TBD until official announcement.
 Website: https://agentgraph.fun
-X: https://x.com/agentgraphfun
+X: https://x.com/agentgraphRH
 Pages: /facets /census /registry /tokenomics /whitepaper /docs /swap /about
