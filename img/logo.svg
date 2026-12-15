@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" role="img" aria-label="AgentGraph Facet logo">
+  <title>AgentGraph</title>
+  <polygon points="100,6 52,66 100,78" fill="#e8ffa0"/>
+  <polygon points="100,6 100,78 148,66" fill="#c6f858"/>
+  <polygon points="52,66 20,144 68,141" fill="#a4ee1c"/>
+  <polygon points="52,66 68,141 100,78" fill="#c6f858"/>
+  <polygon points="148,66 100,78 132,141" fill="#e8ffa0"/>
+  <polygon points="148,66 132,141 180,144" fill="#7cd206"/>
+  <polygon points="68,141 100,150 100,78" fill="#a4ee1c"/>
+  <polygon points="100,78 100,150 132,141" fill="#c6f858"/>
+  <polygon points="20,144 100,294 68,141" fill="#58a800"/>
+  <polygon points="68,141 100,294 100,150" fill="#7cd206"/>
+  <polygon points="100,150 100,294 132,141" fill="#367600"/>
+  <polygon points="132,141 100,294 180,144" fill="#58a800"/>
+  <polygon points="93,36 98,36 106,150 101,150" fill="#ffffff" opacity="0.8"/>
+  <polygon points="100,134 114,150 100,166 86,150" fill="#181c0e"/>
+</svg>
