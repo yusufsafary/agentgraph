@@ -10,5 +10,4 @@ Minimum balance, allocation size, snapshot timing: publish before snapshot.
 Website: https://agentgraph.fun
 Hookit: https://www.hookit.fun
 Ink: https://inkonchain.com
-X: https://x.com/agentgraphRH
 Pages: /facets /census /registry /tokenomics /whitepaper /docs /swap /about

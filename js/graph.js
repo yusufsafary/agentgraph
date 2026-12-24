@@ -3,7 +3,7 @@
 function size(){var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*DPR;c.height=H*DPR;x.setTransform(DPR,0,0,DPR,0,0)}
 size();addEventListener('resize',size);
 c.addEventListener('pointerdown',function(){pulse=(performance.now()-t0)/1000});
-var nodes=[];for(var i=0;i<150;i++){var ring=i%6,nodes.push({ring:ring,a:(i*2.399963)%6.283,s:.25+((i*37)%10)/22,r:1.4+((i*53)%10)/4})}
+var nodes=[];for(var i=0;i<150;i++){var ring=i%6;nodes.push({ring:ring,a:(i*2.399963)%6.283,s:.25+((i*37)%10)/22,r:1.4+((i*53)%10)/4})}
 function frame(now){var t=(now-t0)/1000,cx=W/2,cy=H/2,R=Math.min(W,H)*.46;
  x.clearRect(0,0,W,H);
  var g=x.createRadialGradient(cx,cy,0,cx,cy,R*1.15);g.addColorStop(0,'rgba(139,92,246,.30)');g.addColorStop(.55,'rgba(124,58,237,.10)');g.addColorStop(1,'rgba(7,5,18,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
