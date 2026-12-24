@@ -20,4 +20,4 @@ function renderReg(){if(!regBody)return;var q=(document.getElementById('regQ').v
 if(regBody){['regQ','regFilter','regSort'].forEach(function(id){document.getElementById(id).addEventListener('input',renderReg)});renderReg()}
 var sb=document.getElementById('swapBtn');
 if(sb)sb.onclick=function(){var a=document.getElementById('tokenAddr').value.trim(),out=document.getElementById('swapOut');
- out.innerHTML='<b>Token not launched on Ink yet.</b><p>'+(a?'Address '+a.slice(0,10)+'… reads unofficial until launch announcement. ':'')+'Official $GRAPH contract publishes here and on official X at Hookit launch. Distrust lookalike tokens.</p>'};
+ var official='0x32bF4b4402aAFfF0ab0CC07469DBDC966daD6e38';out.innerHTML=(a.toLowerCase()===official.toLowerCase()?'<b>Official $GRAPH contract.</b><p>'+official+' trades live on Hookit, Ink.</p>':'<b>Unofficial address.</b><p>Official $GRAPH contract is '+official+'. Distrust lookalikes.</p>')};
